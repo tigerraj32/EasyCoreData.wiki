@@ -10,7 +10,5 @@ Here with CoreDataHandler one can use CoreData without knowing deep about it and
 6. Support light weight migration.
 
 
-![](https://tigerraj.files.wordpress.com/2015/12/simulator-screen-shot-dec-18-2015-2-37-09-pm.png)
-![](https://tigerraj.files.wordpress.com/2015/12/simulator-screen-shot-dec-18-2015-2-37-13-pm.png)
-![](https://tigerraj.files.wordpress.com/2015/12/simulator-screen-shot-dec-18-2015-2-57-32-pm.png)
+![](https://tigerraj.files.wordpress.com/2015/12/simulator-screen-shot-dec-18-2015-2-37-09-pm.png)![](https://tigerraj.files.wordpress.com/2015/12/simulator-screen-shot-dec-18-2015-2-37-13-pm.png)![](https://tigerraj.files.wordpress.com/2015/12/simulator-screen-shot-dec-18-2015-2-57-32-pm.png)
 
